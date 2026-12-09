@@ -7,11 +7,11 @@ license = "AGPL-3.0-only"
 requires-python = "==3.12.*"
 # Versions exactes de la Stack de l'épine d'architecture (AD-28).
 dependencies = [
-    "fastapi==0.165.0",
-    "uvicorn[standard]==0.54.0",
+    "fastapi==0.165.2",
+    "uvicorn[standard]==0.55.0",
     "pydantic==2.14.4",
-    "pydantic-settings==2.16.3",
-    "sqlalchemy==2.1.9",
+    "pydantic-settings==2.16.4",
+    "sqlalchemy==2.1.10",
     "geoalchemy2==0.21.0",
     "alembic==1.20.1",
     "psycopg[binary]==3.3.9",
@@ -20,7 +20,7 @@ dependencies = [
     "redis==5.3.1",
     "structlog==26.1.0",
     "prometheus-client==0.26.0",
-    "boto3==1.44.10",
+    "boto3==1.44.19",
     # Contrôle et ré-encodage des photos reçues (core.storage, story 1.10).
     "pillow==13.0.0",
     # Corps multipart/form-data de POST /v1/reports (`meta` + `photo`, story 1.11).
